@@ -56,7 +56,7 @@ AKHub is a curated list of financial and economic data tools, data sources, quan
   - `Free` `Crypto`
 
 - [Siebly](https://siebly.io/sdk)
-  - Open-source (MIT) JavaScript and TypeScript SDKs for crypto exchange REST APIs and WebSockets, covering market data, candles, order books and account data on Binance, Bybit, OKX, Gate, Bitget, KuCoin, Coinbase, Kraken and Hyperliquid; [docs](https://sieblyio.github.io/docs/).
+  - Open-source (MIT) JavaScript and TypeScript SDKs for the REST and WebSocket APIs of crypto exchanges such as Binance, Bybit and OKX, covering market and account data.
   - `Free` `Crypto`
 
 - [Nasdaq Data Link](https://data.nasdaq.com/)
@@ -203,6 +203,10 @@ AKHub is a curated list of financial and economic data tools, data sources, quan
   - A daily index of cryptocurrency market sentiment, with a free API and historical data; attribution is required.
   - `Free` `API` `Crypto`
 
+- [Futures Clock](https://futuresclock.com/)
+  - Trading hours, night sessions, holidays and contract expiry dates for major futures exchanges worldwide (CME, ICE, LME, China's six futures exchanges and more); free on the web, with an MCP endpoint.
+  - `Free` `API` `Global`
+
 ## Commercial Data Sources
 
 - [CSMAR](https://www.csmar.com/)
@@ -308,8 +312,8 @@ AKHub is a curated list of financial and economic data tools, data sources, quan
   - `Free` `Global`
 
 - [AlphaSift](https://github.com/ZhuLinsen/alphasift)
-  - Open-source multi-market quantitative stock screener CLI and read-only 14-tool MCP server built on AKShare and Yahoo Finance, with no-lookahead walk-forward pattern replay and live T+N tracking.
-  - `Free` `China` `Hong Kong` `US` `Global`
+  - Open-source multi-market quantitative stock screening CLI built on public data sources such as AKShare and Yahoo Finance, with YAML-configured multi-factor strategies, walk-forward validation and an MCP server.
+  - `Free` `China` `Global`
 
 ## Quant Platforms
 

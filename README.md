@@ -56,7 +56,7 @@ AKHub 是 [AKFamily](https://akfamily.xyz) 维护的金融与经济数据工具�
   - `免费` `加密货币`
 
 - [Siebly](https://siebly.io/sdk)
-  - 开源（MIT）JavaScript / TypeScript 加密货币交易所 SDK，通过 REST API 和 WebSocket 获取 Binance、Bybit、OKX、Gate、Bitget、KuCoin、Coinbase、Kraken 和 Hyperliquid 的行情、K 线、订单簿和账户数据；[文档](https://sieblyio.github.io/docs/)。
+  - 开源（MIT）的 JavaScript/TypeScript 加密货币交易所 SDK，通过 REST API 和 WebSocket 接入 Binance、Bybit、OKX 等交易所的行情和账户数据。
   - `免费` `加密货币`
 
 - [Nasdaq Data Link](https://data.nasdaq.com/)
@@ -203,6 +203,10 @@ AKHub 是 [AKFamily](https://akfamily.xyz) 维护的金融与经济数据工具�
   - 衡量加密货币市场情绪的每日指数，提供免费 API 和历史数据，使用时需注明数据来源。
   - `免费` `API` `加密货币`
 
+- [Futures Clock](https://futuresclock.com/)
+  - 全球主要期货交易所（CME、ICE、LME 和国内六家期货交易所等）的交易时段、夜盘、节假日安排和合约到期日；网页免费，提供 MCP 接口。
+  - `免费` `API` `全球`
+
 ## 商业数据源
 
 - [CSMAR](https://www.csmar.com/)
@@ -308,8 +312,8 @@ AKHub 是 [AKFamily](https://akfamily.xyz) 维护的金融与经济数据工具�
   - `免费` `全球`
 
 - [AlphaSift](https://github.com/ZhuLinsen/alphasift)
-  - 开源多市场量化选股命令行与 14 工具只读 MCP 服务器，基于 AKShare 与雅虎财经等公开数据源，提供无前瞻 Walk-Forward K 线形态回放与公开 T+N 验证看板。
-  - `免费` `中国` `香港` `美国` `全球`
+  - 开源的多市场量化选股命令行工具，基于 AKShare、雅虎财经等公开数据源，支持 YAML 配置的多因子策略和滚动前向（Walk-forward）验证，并提供 MCP 服务器。
+  - `免费` `中国` `全球`
 
 ## 量化平台
 
