@@ -207,6 +207,10 @@ AKHub is a curated list of financial and economic data tools, data sources, quan
   - Trading hours, night sessions, holidays and contract expiry dates for major futures exchanges worldwide (CME, ICE, LME, China's six futures exchanges and more); free on the web, with an MCP endpoint.
   - `Free` `API` `Global`
 
+- [Markets Open](https://marketsopen.today/)
+  - Shows which markets are open or closed on a given date, covering China's futures and stock exchanges, HKEX and Stock Connect, plus JPX, KRX, LME, ICE, NYSE and other overseas venues; JSON API without registration and open data under CC BY 4.0.
+  - `Free` `API` `China` `Global`
+
 ## Commercial Data Sources
 
 - [CSMAR](https://www.csmar.com/)

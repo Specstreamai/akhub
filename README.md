@@ -207,6 +207,10 @@ AKHub 是 [AKFamily](https://akfamily.xyz) 维护的金融与经济数据工具�
   - 全球主要期货交易所（CME、ICE、LME 和国内六家期货交易所等）的交易时段、夜盘、节假日安排和合约到期日；网页免费，提供 MCP 接口。
   - `免费` `API` `全球`
 
+- [Markets Open](https://marketsopen.today/)
+  - 按日期查询各市场开市或休市，覆盖国内期货和证券交易所、港交所与沪深港通，以及日本、韩国、LME、ICE、纽交所等海外市场；提供免注册的 JSON API 和 CC BY 4.0 开放数据。
+  - `免费` `API` `中国` `全球`
+
 ## 商业数据源
 
 - [CSMAR](https://www.csmar.com/)
