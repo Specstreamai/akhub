@@ -92,6 +92,7 @@ AKHub 是 [AKFamily](https://akfamily.xyz) 维护的金融与经济数据工具�
 - [Futu OpenAPI](https://github.com/FutunnOpen/py-futu-api)
   - 富途 OpenAPI 的官方 Python SDK，通过本地网关 OpenD 获取港股、美股等市场的行情并进行交易；需要富途账户，部分行情需另购权限。
   - `免费增值` `香港` `美国`
+- [SpecStream Data Catalog](https://specstream.ai/data) : 25.9M+ structured CSV datasets across 182+ families and 56 native languages covering global companies, RIA wealth advisers, federal contractors, clinical trials, and FDA MedTech.
 
 ## 公开数据源
 
